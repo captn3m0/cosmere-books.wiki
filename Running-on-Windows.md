@@ -15,3 +15,5 @@ Instead of the above command, run
 and use the correct book code from  https://github.com/captn3m0/cosmere-books/#generation. For example, to generate just the Rhythm of War ebook, run the following:
 
 `docker run --rm --volume //c/:/output/ captn3m0/cosmere-books:latest row`
+
+Books are generated in EPUB/MOBI/PDF/CBZ formats as applicable.
