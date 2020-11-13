@@ -2,7 +2,8 @@
 2. Open a terminal
 3. Run the following:
 
-```docker pull captn3m0/cosmere-books
+```
+docker pull captn3m0/cosmere-books
 docker run --rm --volume "$(pwd):/output" captn3m0/cosmere-books:latest [book-code]
 ```
 
